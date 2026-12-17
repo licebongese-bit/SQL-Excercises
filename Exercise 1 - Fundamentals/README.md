@@ -1,29 +1,30 @@
 # Exercise 1: SELECT & Filtering
 
 ## About this exercise
-This is the first exercise in the SQL series and the starting point for learning how to read data from a database. It introduces the two most commonly used parts of SQL: choosing which columns to return and filtering which rows to keep.
+This was my first SQL exercise, and it covered the basics of reading data from a table: choosing which columns to return and filtering which rows to keep.
 
-The exercise is done by hand, on paper. You work out each query and predict what the results will look like, without running anything on a database. This builds a clear understanding of how SQL behaves before you rely on a tool to check it.
+I did it by hand on paper. For each question I wrote the query myself and then drew the output table I expected, without running anything on a database. Working it out this way helped me understand how SQL behaves before relying on a tool to check it.
 
-## Skills practised
-- Selecting all columns or only the ones you need
+## What I practised
+- Selecting all columns, or only the ones I need
 - Removing duplicate values
 - Sorting results in ascending and descending order
 - Limiting the number of rows returned
-- Filtering rows with conditions, and combining conditions with `AND`, `OR`, `NOT` and `IN`
+- Filtering rows with conditions, and combining them with `AND`, `OR`, `NOT` and `IN`
 - Predicting a query's output before running it
 
-## Level
-Beginner. No prior SQL experience is needed.
+## My approach
+1. I read the table carefully before writing anything.
+2. I wrote each query clause by clause, in the order SQL expects: `SELECT`, `FROM`, `WHERE`, `ORDER BY`, `LIMIT`.
+3. I worked out the result row by row, then drew the output table.
+4. I used the exact column names listed for each question.
+
+## What I learned
+- The order of clauses in a query matters.
+- `DISTINCT` is useful for finding the unique values in a column.
+- `ORDER BY` combined with `LIMIT` is how to get a "top N" result.
+- `IN` is a cleaner way to match several values than chaining `OR` conditions.
 
 ## What's in this folder
-The exercise sheet (PDF) with the full instructions, the dataset and the questions.
-
-## Approach
-1. Read the table carefully before writing anything.
-2. Write each query clause by clause, in the order SQL expects: `SELECT`, `FROM`, `WHERE`, `ORDER BY`, `LIMIT`.
-3. Work out the result row by row, then draw the output table.
-4. If you have access to a SQL environment afterwards, run your queries to check them.
-
-## Next
-Continue to the next exercise in the series.
+- The exercise sheet (PDF) with the instructions, dataset and questions
+- My answer sheet with the queries I wrote and the output tables I drew
