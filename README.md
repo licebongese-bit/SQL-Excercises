@@ -9,12 +9,12 @@ Each exercise has its own folder with its own README, which explains what the ex
 
 | # | Exercise | Focus | Folder |
 |---|----------|-------|--------|
-| 1 | SELECT & Filtering | `SELECT`, `DISTINCT`, `WHERE`, `ORDER BY`, `LIMIT`, `AND`, `OR`, `NOT`, `IN` | [Exercise 1](./Exercise-1) |
-| 2 | Aggregate Functions & Operators | `COUNT`, `SUM`, `AVG`, `MIN`, `MAX`, `GROUP BY`, `HAVING`, `BETWEEN` | [Exercise 2](./Exercise-2) |
-| 3 | CASE Statements | `CASE` expressions, classifying rows into categories | [Exercise 3](./Exercise-3) |
-| 4 | UNION & UNION ALL | Combining result sets, handling duplicates | [Exercise 4](./Exercise-4) |
-| 5 | Advanced SQL: NULL Functions | `IFNULL()`, `ISNULL()`, `COALESCE()`, counting missing values | [Exercise 5](./Exercise-5) |
-| 6 | SQL Date Functions | Extracting, formatting and calculating with dates | [Exercise 6](./Exercise-6) |
+| 1 | SELECT & Filtering | `SELECT`, `DISTINCT`, `WHERE`, `ORDER BY`, `LIMIT`, `AND`, `OR`, `NOT`, `IN` | Exercise 1 |
+| 2 | Aggregate Functions & Operators | `COUNT`, `SUM`, `AVG`, `MIN`, `MAX`, `GROUP BY`, `HAVING`, `BETWEEN` | Exercise 2 |
+| 3 | CASE Statements | `CASE` expressions, classifying rows into categories | Exercise 3 |
+| 4 | UNION & UNION ALL | Combining result sets, handling duplicates | Exercise 4 |
+| 5 | Advanced SQL: NULL Functions | `IFNULL()`, `ISNULL()`, `COALESCE()`, counting missing values | Exercise 5 |
+| 6 | SQL Date Functions | Extracting, formatting and calculating with dates | Exercise 6 |
 
 ## Skills covered
 - Retrieving, sorting and filtering data
